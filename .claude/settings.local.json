@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash([ -e \"D:/daoshu_data_analysis/dalantir_ai_database_graph_analysis/$f\" ])",
+      "Bash(node -e ' *)",
+      "Bash(git init *)",
+      "Bash(git check-ignore *)",
+      "Bash(ls .claude/)"
+    ]
+  }
+}

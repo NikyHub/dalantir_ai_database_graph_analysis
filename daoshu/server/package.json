@@ -1,0 +1,25 @@
+{
+    "name": "daoshu-ai-server",
+    "version": "1.0.0",
+    "description": "Backend service for DaoShu AI",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node index.js",
+        "dev": "node --watch index.js",
+        "start:large": "node --max-old-space-size=8192 --expose-gc index.js",
+        "dev:large": "node --max-old-space-size=8192 --expose-gc --watch index.js"
+    },
+    "dependencies": {
+        "@alicloud/pop-core": "^1.8.0",
+        "bcrypt": "^6.0.0",
+        "cors": "^2.8.5",
+        "dotenv": "^16.3.1",
+        "express": "^4.18.2",
+        "jsonwebtoken": "^9.0.3",
+        "mysql2": "^3.6.5",
+        "neo4j-driver": "^5.15.0",
+        "pg": "^8.16.3",
+        "rate-limiter-flexible": "^9.0.1"
+    }
+}
